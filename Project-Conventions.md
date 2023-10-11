@@ -51,3 +51,67 @@ git commit -m "Fix: `iOS`에서 로그인 미동작 오류 수정
 resolves: #13
 "
 ```
+---
+## Issue
+
+### 이슈 기본 규칙
+- GitHub 이슈는 하나의 작업(task) 단위로 설정한다.
+- 모든 이슈는 [시간은행 GitHub Projects](https://github.com/orgs/kookmin-sw/projects/29/views/1)에 등록 되어있어야 한다.
+- 이슈의 용도는 아이디어 공유, 피드백, 태스크, 버그 관리 등에 사용한다.
+
+### 이슈 템플릿
+
+- 2023 국민대학교 시간은행 프로젝트의 이슈 템플릿은 Feature Request, Bug Report 두 가지 유형의 이슈를 다룬다. <br/>
+- 필요와 협의에 따라 추가적으로 이슈 템플릿을 확장 할 수 있다.
+- 2023 국민대학교 시간은행 프로젝트 관련 저장소들은 아래 템플릿 양식을 공통으로 적용한다.
+
+**Feature Request(기능 요청)**
+```markdown
+---
+name: "Feature request (기능 요청)"
+about: 프로젝트에 필요한 기능에 대한 아이디어를 제시합니다.
+title: ''
+labels: enhancement
+assignees: ''
+
+---
+
+**Main idea**
+추가하거나 개선하고자 하는 사항에 대하여 설명해주세요.
+
+**Alternative ideas**
+Main idea에 대한 대안 아이디어나 방향이 있는 경우에 설명해주세요.
+
+**Anything else?**
+기능 요청에 대한 부가 설명이 필요한 경우에 작성해주세요.
+```
+
+
+**Bug Report(버그 보고)**
+```markdown
+---
+name: "Bug report (버그 보고)"
+about: 프로젝트 진행 과정에서 발생한 버그를 보고합니다.
+title: ''
+labels: bug
+assignees: ''
+
+---
+
+**Describe the bug**
+버그(문제 상황)에 대한 설명을 간결하게 작성해주세요.
+(문제 상황 이해를 돕기 이한 스크린샷 및 영상 첨부도 가능합니다.)
+
+**To Reproduce**
+문제 상황을 재현하는 방법에 대하여 작성해주세요.
+Ex)
+1. `Start iOS Simulator` 버튼을 클릭한다.
+2. `Home` 페이지로 이동하여...
+
+**Anything else?**
+기능 요청에 대한 부가 설명이 필요한 경우에 작성해주세요.
+```
+
+각 저장소의 루트 디렉토리에 `.github/ISSUE_TEMPLATE` 디렉토리를 생성한 뒤, `.md` 확장자 파일로 템플릿을 등록하여 적용할 수 있다.
+
+GitHub.com에서 이슈 템플릿을 생성하고자 하는 저장소에 들어가서 "Settings" 탭에서 직접 추가할 수도 있다([Creating issue template](https://docs.github.com/ko/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository#creating-issue-forms)).
