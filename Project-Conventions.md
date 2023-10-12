@@ -115,3 +115,38 @@ Ex)
 각 저장소의 루트 디렉토리에 `.github/ISSUE_TEMPLATE` 디렉토리를 생성한 뒤, `.md` 확장자 파일로 템플릿을 등록하여 적용할 수 있다.
 
 GitHub.com에서 이슈 템플릿을 생성하고자 하는 저장소에 들어가서 "Settings" 탭에서 직접 추가할 수도 있다([Creating issue template](https://docs.github.com/ko/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository#creating-issue-forms)).
+
+---
+
+## Pull Request
+
+### PR 기본 규칙
+- PR 제목은 "타입: 제목"의 형태로 작성하며 작업 단위인 하위 이슈와 동일한 타입을 갖도록 한다.
+- 작업이 진행 중인 PR은 `draft` 상태로 변경하며 작업이 완료된 경우, 리뷰어를 지정한 뒤 `open` 상태로 변경한다.
+- PR이 리뷰 중인 경우 하위 이슈들의 상태를 [국민대학교 시간은행 프로젝트](https://github.com/orgs/kookmin-sw/projects/29/views/5) 상에서 "👀리뷰중"으로 변경한다.
+
+### PR 템플릿
+```
+### Description
+
+변경 사항에 대한 요약과 어떤 문제가 해결되었는지 설명에 포함해주세요. 또한 PR의 관련 동기와 맥락에 대한 설명도 설명해주세요.
+
+Fixes # (issue)
+
+### Type of change
+
+해당 PR이 만족하는 유형을 모두 체크해주세요.
+
+- [ ] 버그 수정
+- [ ] 새로운 기능 개발
+- [ ] 문서 변경
+- [ ] 문서 변경이 필요한 변경 사항
+
+
+### Screeenshots(필요한 경우)
+
+
+### Other information
+
+PR에 대한 추가 설명이 필요한 경우에 작성해주세요.
+```
